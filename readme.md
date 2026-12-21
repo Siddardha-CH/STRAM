@@ -69,6 +69,8 @@ CREATE DATABASE coderefine;
 ```bash
 cd stram-backend
 export GROQ_API_KEY=your_key_here
+export DB_PASSWORD=your_postgres_password
+export JWT_SECRET=any_random_text_of_32_or_more_characters
 mvn spring-boot:run
 # API starts at http://localhost:8000
 ```
